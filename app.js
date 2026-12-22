@@ -3,12 +3,12 @@
 import { SITE_CONFIG } from './config.js';
 import { storage } from './storage.js';
 import { sfx } from './audio.js';
-import { snakeGame } from './games/snake.js';
-import { game2048 } from './games/game2048.js';
-import { breakoutGame } from './games/breakout.js';
-import { memoryGame } from './games/memory.js';
-import { minesweeperGame } from './games/minesweeper.js';
-import { tictactoeGame } from './games/tictactoe.js';
+import { snakeGame } from './snake.js';
+import { game2048 } from './game2048.js';
+import { breakoutGame } from './breakout.js';
+import { memoryGame } from './memory.js';
+import { minesweeperGame } from './minesweeper.js';
+import { tictactoeGame } from './tictactoe.js';
 
 const GAMES = [
   snakeGame,

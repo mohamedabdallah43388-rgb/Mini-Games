@@ -1,6 +1,6 @@
 // Mini Games — Offline-capable Service Worker for PWA & PWABuilder
 
-const CACHE_NAME = 'mini-games-v4';
+const CACHE_NAME = 'mini-games-v5';
 
 const APP_ASSETS = [
   './',
@@ -8,19 +8,19 @@ const APP_ASSETS = [
   './privacy.html',
   './styles.css',
   './site.webmanifest',
-  './icons/icon-192.png',
-  './icons/icon-512.png',
-  './icons/icon-512-maskable.png',
-  './js/config.js',
-  './js/storage.js',
-  './js/audio.js',
-  './js/app.js',
-  './js/games/snake.js',
-  './js/games/game2048.js',
-  './js/games/breakout.js',
-  './js/games/memory.js',
-  './js/games/minesweeper.js',
-  './js/games/tictactoe.js',
+  './icon-192.png',
+  './icon-512.png',
+  './icon-512-maskable.png',
+  './config.js',
+  './storage.js',
+  './audio.js',
+  './app.js',
+  './snake.js',
+  './game2048.js',
+  './breakout.js',
+  './memory.js',
+  './minesweeper.js',
+  './tictactoe.js',
 ];
 
 self.addEventListener('install', (event) => {
