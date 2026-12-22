@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mohamedabdallah43388-rgb.github.io/Mini-Games/sitemap.xml

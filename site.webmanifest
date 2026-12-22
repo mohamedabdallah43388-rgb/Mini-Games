@@ -1,0 +1,35 @@
+{
+  "id": "./",
+  "name": "Mini Games — Mohamed Abdallah",
+  "short_name": "Mini Games",
+  "description": "ألعاب متصفح كلاسيكية سريعة بدون تحميل من تصميم Mohamed Abdallah: Snake و2048 وBrick Breaker وMemory Match وMinesweeper وTic-Tac-Toe.",
+  "lang": "en",
+  "dir": "auto",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1116",
+  "theme_color": "#2dd4bf",
+  "orientation": "any",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Games — Mohamed Abdallah | ألعاب مجانية</title>
+  <meta name="description" content="Mini Games by Mohamed Abdallah (محمد عبدالله) — Play 6 crisp, zero-lag browser games: Snake, 2048, Brick Breaker, Memory Match, Minesweeper, and Tic-Tac-Toe." />
+  <meta name="author" content="Mohamed Abdallah" />
+  <meta name="keywords" content="Mohamed Abdallah, محمد عبدالله, Mini Games, ألعاب مجانية, ألعاب متصفح, Snake, 2048, Brick Breaker, Memory Match, Minesweeper, Tic-Tac-Toe" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2dd4bf" />
+  <link rel="canonical" href="https://mohamedabdallah43388-rgb.github.io/Mini-Games/" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mini Games — Mohamed Abdallah" />
+  <meta property="og:description" content="Six fast, zero-lag browser games by Mohamed Abdallah (محمد عبدالله). Save your high scores and play instantly." />
+  <meta property="og:url" content="https://mohamedabdallah43388-rgb.github.io/Mini-Games/" />
+  <meta property="og:site_name" content="Mini Games — Mohamed Abdallah" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Mini Games — Mohamed Abdallah" />
+  <meta name="twitter:description" content="Play Snake, 2048, Brick Breaker, Memory Match, Minesweeper, and Tic-Tac-Toe free in your browser — by Mohamed Abdallah." />
+
+  <!-- Structured Data for Google Search (update siteUrl after deploying!) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "name": "Mohamed Abdallah",
+        "alternateName": "محمد عبدالله",
+        "url": "https://mohamedabdallah43388-rgb.github.io/Mini-Games/",
+        "sameAs": [
+          "https://github.com/mohamedabdallah43388-rgb"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "name": "Mini Games",
+        "alternateName": "Mini Games — Mohamed Abdallah",
+        "url": "https://mohamedabdallah43388-rgb.github.io/Mini-Games/",
+        "description": "Free instant browser mini-games arcade by Mohamed Abdallah with Snake, 2048, Brick Breaker, Memory Match, Minesweeper, and Tic-Tac-Toe.",
+        "author": {
+          "@type": "Person",
+          "name": "Mohamed Abdallah"
+        }
+      }
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23161b24'/%3E%3Crect x='6' y='11' width='20' height='12' rx='5' fill='%232dd4bf'/%3E%3Cpath d='M11 15v4M9 17h4' stroke='%230e1116' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='20' cy='16' r='1.4' fill='%230e1116'/%3E%3Ccircle cx='23' cy='18' r='1.4' fill='%230e1116'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" class="brand" id="btn-home" aria-label="Mini Games Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 28 28" width="24" height="24" fill="none">
+            <rect x="2" y="7" width="24" height="14" rx="6" fill="currentColor" opacity="0.18" stroke="currentColor" stroke-width="2" />
+            <path d="M9 11.5v5M6.5 14h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            <circle cx="18.2" cy="13" r="1.4" fill="currentColor" />
+            <circle cx="21.2" cy="15.4" r="1.4" fill="currentColor" />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Mini Games</span>
+          <span class="brand-sub">by Mohamed Abdallah</span>
+        </span>
+      </button>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-secondary btn-sm btn-support" id="btn-support" title="Support the creator">
+          <span aria-hidden="true">♥</span>
+          <span>Support</span>
+        </button>
+        <div class="stat-chip" title="Total games played across all titles">
+          <span class="stat-label">Played</span>
+          <span class="stat-value mono" id="total-played">0</span>
+        </div>
+        <button type="button" class="icon-btn" id="btn-sound" aria-label="Toggle sound effects" aria-pressed="true" title="Toggle sound">
+          <svg class="icon-on" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <path d="M15.54 8.46a5 5 0 0 1 0 7.07" />
+            <path d="M19.07 4.93a10 10 0 0 1 0 14.14" />
+          </svg>
+          <svg class="icon-off" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 5L6 9H2v6h4l5 4V5z" />
+            <line x1="23" y1="9" x2="17" y2="15" />
+            <line x1="17" y1="9" x2="23" y2="15" />
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="btn-theme" aria-label="Toggle color theme" title="Switch theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <!-- LOBBY VIEW -->
+    <section id="view-lobby" class="view view-lobby" aria-label="Games Lobby">
+      <div class="hero">
+        <div class="hero-copy">
+          <h1>Pick a game.<br />Beat your best.</h1>
+          <p class="hero-desc">Six crisp, zero-lag classics built for keyboard, mouse, and touch. Scores save automatically in your browser.</p>
+        </div>
+        <div class="hero-cta">
+          <button type="button" class="btn btn-primary" id="btn-random">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="16 3 21 3 21 8" />
+              <line x1="4" y1="20" x2="21" y2="3" />
+              <polyline points="21 16 21 21 16 21" />
+              <line x1="15" y1="15" x2="21" y2="21" />
+              <line x1="4" y1="4" x2="9" y2="9" />
+            </svg>
+            Surprise Me
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="filter-tabs" role="tablist" aria-label="Filter games by category">
+          <button type="button" class="tab active" role="tab" aria-selected="true" data-filter="all">All Games</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-filter="arcade">Arcade</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-filter="puzzle">Puzzle</button>
+          <button type="button" class="tab" role="tab" aria-selected="false" data-filter="strategy">Strategy</button>
+        </div>
+        <div class="lobby-meta mono" id="lobby-count">6 games ready</div>
+      </div>
+
+      <div class="games-grid" id="games-grid" role="list">
+        <!-- Populated dynamically by js/app.js -->
+      </div>
+
+      <!-- Optional Ad Slot (hidden unless ads.enabled or ads.showPlaceholders in js/config.js) -->
+      <div class="ad-slot-wrap" id="ad-lobby-wrap" hidden aria-label="Advertisement"></div>
+
+      <!-- Creator / Personal Brand Section (SEO + Social + Monetization) -->
+      <section class="creator-card" id="creator" aria-label="About Mohamed Abdallah">
+        <div class="creator-avatar" id="creator-avatar" aria-hidden="true">MA</div>
+        <div class="creator-info">
+          <div class="creator-eyebrow">Created &amp; Hosted By</div>
+          <h2 class="creator-name" id="creator-name">محمد عبدالله (Mohamed Abdallah)</h2>
+          <p class="creator-bio" id="creator-bio" dir="auto">مرحباً بك في Mini Games من تطوير محمد عبدالله (Mohamed Abdallah)! العب 6 ألعاب كلاسيكية خفيفة وسريعة على الموبايل والكمبيوتر بدون تحميل.</p>
+          <div class="creator-links" id="creator-links"></div>
+        </div>
+        <div class="creator-cta">
+          <button type="button" class="btn btn-primary btn-sm" id="btn-creator-support">Support / ادعمني</button>
+        </div>
+      </section>
+    </section>
+
+    <!-- GAME STAGE VIEW -->
+    <section id="view-stage" class="view view-stage" hidden aria-label="Active Game">
+      <div class="stage-topbar">
+        <div class="stage-left">
+          <button type="button" class="btn btn-ghost" id="btn-back">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+            Lobby
+          </button>
+          <div class="stage-title-wrap">
+            <span class="stage-dot" id="stage-dot" aria-hidden="true"></span>
+            <h2 class="stage-title" id="stage-title">Game Title</h2>
+          </div>
+        </div>
+
+        <div class="stage-hud" id="stage-hud" aria-live="polite">
+          <!-- Populated per game -->
+        </div>
+
+        <div class="stage-controls">
+          <button type="button" class="btn btn-secondary btn-sm" id="btn-restart" title="Restart game (R)">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <polyline points="3 3 3 8 8 8" />
+            </svg>
+            <span>Restart</span>
+          </button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-help" title="How to play">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+              <line x1="12" y1="17" x2="12.01" y2="17" />
+            </svg>
+            <span>Rules</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="stage-surface" id="stage-surface">
+        <div id="game-mount" class="game-mount"></div>
+      </div>
+
+      <div class="stage-footer">
+        <p class="stage-hint" id="stage-hint"></p>
+        <div class="stage-shortcuts" aria-hidden="true">
+          <kbd>R</kbd> Restart <span class="sep">·</span> <kbd>Esc</kbd> Lobby
+        </div>
+      </div>
+
+      <!-- Optional Stage Ad Slot (hidden unless configured in js/config.js) -->
+      <div class="ad-slot-wrap" id="ad-stage-wrap" hidden aria-label="Advertisement"></div>
+    </section>
+  </main>
+
+  <!-- HOW TO PLAY MODAL -->
+  <div class="modal-backdrop" id="help-modal" hidden role="dialog" aria-modal="true" aria-labelledby="help-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="help-title">How to Play</h3>
+        <button type="button" class="icon-btn" id="btn-close-help" aria-label="Close rules">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="help-body"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-primary" id="btn-help-ok">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SUPPORT / MONETIZATION MODAL -->
+  <div class="modal-backdrop" id="support-modal" hidden role="dialog" aria-modal="true" aria-labelledby="support-title">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="support-title">Support <span id="support-brand">Mini Games</span></h3>
+        <button type="button" class="icon-btn" id="btn-close-support" aria-label="Close support dialog">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="support-body" dir="auto"></div>
+      <div class="modal-foot">
+        <button type="button" class="btn btn-primary" id="btn-support-ok">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast-region" aria-live="polite" aria-atomic="true">
+    <div class="toast" id="toast" hidden></div>
+  </div>
+
+  <footer class="site-footer">
+    <p>
+      <span id="footer-brand">Mini Games</span> · Built by <strong id="footer-owner">Mohamed Abdallah</strong> ·
+      <a href="privacy.html" class="footer-link">Privacy Policy</a> ·
+      <button type="button" class="link-btn" id="btn-reset-data">Reset stats</button>
+    </p>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
